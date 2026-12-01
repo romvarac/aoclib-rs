@@ -1,2 +1,2 @@
 [workspace]
-members = ["aoc2025", "aoclib"]
+members = ["aoc2025", "aoc2026", "aoclib"]

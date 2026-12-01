@@ -6,25 +6,31 @@ Rust solutions for [Advent of Code](https://adventofcode.com/), plus a small hel
 
 ```
 aoclib-rs/
-├── Cargo.toml          # workspace: aoc2025, aoclib
+├── Cargo.toml          # workspace: aoc2025, aoc2026, aoclib
 ├── aoclib/             # shared helpers (input reading, Runner trait, timing output)
-└── aoc2025/
-    ├── inputs/         # puzzle inputs, named <year>_<day>.txt
-    └── src/
-        ├── main.rs     # picks which day(s) to run
-        └── aoc2025_DD.rs
+├── aoc2025/
+│   ├── inputs/         # puzzle inputs, named <year>_<day>.txt
+│   └── src/
+│       ├── main.rs     # picks which day(s) to run
+│       └── aoc2025_DD.rs
+└── aoc2026/            # same structure as aoc2025
 ```
+
+| Year | Crate | Days |
+|------|-------|------|
+| 2025 | `aoc2025` | 1–7 |
+| 2026 | `aoc2026` | 1 |
 
 ## Running
 
 Inputs are read from the relative path `inputs/<year>_<day>.txt`, so run from the year's directory:
 
 ```sh
-cd aoc2025
+cd aoc2025   # or aoc2026
 cargo run --release
 ```
 
-Choose what runs in `aoc2025/src/main.rs`:
+Choose what runs in the year's `src/main.rs`, e.g. `aoc2025/src/main.rs`:
 
 ```rust
 fn main() {
@@ -59,6 +65,8 @@ Output shows the parse time and each part's answer with its time (seconds.millis
 A part returns `Vec<String>` so it can print multi-line answers (e.g. ASCII-art grids); extra lines are indented under the first.
 
 ## Adding a day
+
+Shown for 2025; for 2026 swap `2025` → `2026` in paths and names.
 
 1. Save the input as `aoc2025/inputs/2025_<day>.txt`.
 2. Create `aoc2025/src/aoc2025_<DD>.rs`:
