@@ -7,6 +7,7 @@ mod aoc2025_04;
 mod aoc2025_05;
 mod aoc2025_06;
 mod aoc2025_07;
+mod aoc2025_08;
 
 use aoc2025_01::*;
 use aoc2025_02::*;
@@ -15,9 +16,10 @@ use aoc2025_04::*;
 use aoc2025_05::*;
 use aoc2025_06::*;
 use aoc2025_07::*;
+use aoc2025_08::*;
 
 fn main() {
-    run_2025(Selector::One(7));
+    run_2025(Selector::One(8));
 }
 
 fn run_2025(which: Selector) {
@@ -28,9 +30,11 @@ fn run_2025(which: Selector) {
     let mut day05 = Aoc2025_05::new();
     let mut day06 = Aoc2025_06::new();
     let mut day07 = Aoc2025_07::new();
+    let mut day08 = Aoc2025_08::new();
 
     let mut days: Vec<&mut dyn Runner> = vec![
         &mut day01, &mut day02, &mut day03, &mut day04, &mut day05, &mut day06, &mut day07,
+        &mut day08,
     ];
     match which {
         Selector::All => {
